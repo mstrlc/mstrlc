@@ -1,8 +1,14 @@
-### hi there :wave:
+### Hi, I'm Matyáš 👋
 
-my name is Matyáš and I study software engineering at FI MUNI in Brno.
+Software engineer in Brno, mostly native mobile (iOS and Android), also backend and web.
+Previously at Futured and Red Hat. Into maps, cycling data and self-hosting.
 
-welcome to my profile!
+**Things I've built**
 
-[![My GitHub stats-dark](https://github-readme-stats.vercel.app/api?username=mstrlc&count_private=true&show_icons=true&theme=dark&include_all_commits=true&disable_animations=true&hide_border=true#gh-dark-mode-only)](#gh-dark-mode-only)
-[![My GitHub stats-light](https://github-readme-stats.vercel.app/api?username=mstrlc&count_private=true&show_icons=true&theme=default&include_all_commits=true&disable_animations=true&hide_border=true#gh-light-mode-only)](#gh-light-mode-only)
+- 🌅 [Ditherglow](https://ditherglow.app): a living, sky-following wallpaper for macOS (Swift + Metal)
+- 💸 [Spending Tracker](https://github.com/mstrlc/spending-tracker): self-hosted household finance app (Compose, Kotlin Multiplatform, Ktor, React)
+- 🚵 [Gritmeter](https://gritmeter.app): surface breakdown for every Strava ride (Python, Strava webhooks, OSM)
+- 🗺️ [More Maps for Strava](https://github.com/mstrlc/more-maps-for-strava): browser extension adding map layers and Street View to Strava
+- 🚦 [Routing Server](https://github.com/mstrlc/routing-server): Bachelor's thesis, traffic-aware routing for Brno (FastAPI, PostgreSQL, Dean's Award)
+
+🌐 [mstrlc.eu](https://mstrlc.eu)
